@@ -1,0 +1,123 @@
+/* Background */
+
+body {
+
+margin: 0;
+
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+background:
+linear-gradient(
+rgba(0,0,0,0.6),
+rgba(0,0,0,0.6)
+),
+url("/static/assets/yoga-bg.jpg");
+
+background-size: cover;
+background-position: center;
+
+color: white;
+
+}
+
+/* Navbar */
+
+.navbar {
+
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+padding: 15px 40px;
+
+background: rgba(0,0,0,0.8);
+
+}
+
+.logo {
+
+font-size: 24px;
+font-weight: bold;
+
+}
+
+.nav-links a {
+
+color: white;
+
+text-decoration: none;
+
+margin-left: 20px;
+
+}
+
+/* Center Card */
+
+.container {
+
+display: flex;
+
+justify-content: center;
+align-items: center;
+
+height: 80vh;
+
+}
+
+/* Glass Card */
+
+.card {
+
+background: rgba(255,255,255,0.15);
+
+backdrop-filter: blur(12px);
+
+padding: 40px;
+
+border-radius: 20px;
+
+text-align: center;
+
+box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+
+}
+
+/* File Input */
+
+input[type="file"] {
+
+margin-top: 20px;
+
+color: white;
+
+}
+
+/* Button */
+
+button {
+
+margin-top: 20px;
+
+padding: 12px 25px;
+
+font-size: 16px;
+
+border-radius: 10px;
+
+border: none;
+
+background: #00c9a7;
+
+color: white;
+
+cursor: pointer;
+
+transition: 0.3s;
+
+}
+
+button:hover {
+
+transform: scale(1.08);
+
+}

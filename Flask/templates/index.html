@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>ZenFlow - AI Yoga Pose Detection</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- External CSS -->
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/index.css') }}">
+
+</head>
+
+<body>
+
+<!-- Loader -->
+
+<div id="loader">
+
+<h2>🧘 Loading ZenFlow...</h2>
+
+</div>
+
+<!-- Navbar -->
+
+<div class="navbar">
+
+<div class="logo">
+
+🧘 ZenFlow
+
+</div>
+
+<div class="nav-links">
+
+<a href="/">Home</a>
+
+<a href="/input">Upload</a>
+
+<a href="/webcam">Webcam</a>
+
+<button
+class="dark-btn"
+onclick="toggleDarkMode()">
+
+🌙
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Hero Section -->
+
+<div class="hero">
+
+<div class="glass-box">
+
+<h1>
+
+AI Yoga Pose Detection
+
+</h1>
+
+<p>
+
+Enhance your yoga practice using Artificial Intelligence.
+Detect poses, receive recommendations, and improve posture accuracy.
+
+</p>
+
+<div class="buttons">
+
+<a href="/input">
+
+<button class="btn btn-upload">
+
+📤 Upload Image
+
+</button>
+
+</a>
+
+<a href="/webcam">
+
+<button class="btn btn-webcam">
+
+🎥 Use Webcam
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Features -->
+
+<div class="features">
+
+<h2>✨ Key Features</h2>
+
+<div class="feature-container">
+
+<div class="feature-box">
+
+<h3>📷 Image Detection</h3>
+
+<p>
+
+Upload yoga images and detect poses instantly using AI.
+
+</p>
+
+</div>
+
+<div class="feature-box">
+
+<h3>🎥 Webcam Support</h3>
+
+<p>
+
+Capture real-time yoga poses directly from camera.
+
+</p>
+
+</div>
+
+<div class="feature-box">
+
+<h3>🧠 AI Recommendations</h3>
+
+<p>
+
+Get recommended duration and benefits.
+
+</p>
+
+</div>
+
+<div class="feature-box">
+
+<h3>🧘 Reference Guidance</h3>
+
+<p>
+
+See correct pose reference images.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- About -->
+
+<div class="about">
+
+<h2>About ZenFlow</h2>
+
+<p>
+
+ZenFlow is an AI-powered yoga pose detection system built using
+Deep Learning and Transfer Learning techniques.
+It helps users improve posture, prevent injuries,
+and practice yoga correctly.
+
+</p>
+
+</div>
+
+<!-- Footer -->
+
+<div class="footer">
+
+<p>
+
+© 2026 ZenFlow | AI Yoga Pose Detection Project
+
+</p>
+
+</div>
+
+<!-- External JavaScript -->
+
+<script
+src="{{ url_for('static', filename='js/index.js') }}">
+</script>
+
+</body>
+
+</html>

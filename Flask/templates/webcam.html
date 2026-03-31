@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Webcam Yoga Detection - ZenFlow</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- External CSS -->
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/webcam.css') }}">
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<div class="navbar">
+
+<div class="logo">
+
+🧘 ZenFlow
+
+</div>
+
+<div class="nav-links">
+
+<a href="/">Home</a>
+<a href="/input">Upload</a>
+<a href="/webcam">Webcam</a>
+
+</div>
+
+</div>
+
+<!-- Webcam Section -->
+
+<div class="container">
+
+<div class="card">
+
+<h2>🎥 Webcam Yoga Detection</h2>
+
+<!-- Camera -->
+
+<video
+id="video"
+width="400"
+height="300"
+autoplay>
+</video>
+
+<br>
+
+<!-- Captured Image -->
+
+<h3
+id="captureTitle"
+style="display:none;">
+
+📸 Captured Image
+
+</h3>
+
+<img
+id="capturedImage"
+width="300">
+
+<!-- Buttons -->
+
+<button
+class="start-btn"
+onclick="startCamera()">
+
+▶ Start Camera
+
+</button>
+
+<button
+class="capture-btn"
+onclick="captureFrame()">
+
+📸 Capture Pose
+
+</button>
+
+<!-- Loader -->
+
+<div
+class="loader"
+id="loader">
+</div>
+
+<!-- Result -->
+
+<h3
+id="pose"
+class="pose-text">
+
+Pose: Waiting...
+
+</h3>
+
+<p id="duration"></p>
+
+<p id="benefits"></p>
+
+<!-- Confidence Bar -->
+
+<div class="progress">
+
+<div
+id="confidenceBar"
+class="progress-bar">
+</div>
+
+</div>
+
+<p id="confidenceText"></p>
+
+<!-- Reference -->
+
+<h3
+id="referenceTitle"
+style="display:none;">
+
+⭐ Reference Pose
+
+</h3>
+
+<img
+id="referenceImage"
+width="250">
+
+</div>
+
+</div>
+
+<!-- External JavaScript -->
+
+<script
+src="{{ url_for('static', filename='js/webcam.js') }}">
+</script>
+
+</body>
+
+</html>

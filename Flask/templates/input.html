@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Upload Yoga Image - ZenFlow</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- External CSS -->
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/input.css') }}">
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<div class="navbar">
+
+<div class="logo">
+
+🧘 ZenFlow
+
+</div>
+
+<div class="nav-links">
+
+<a href="/">Home</a>
+
+<a href="/input">Upload</a>
+
+<a href="/webcam">Webcam</a>
+
+</div>
+
+</div>
+
+<!-- Upload Section -->
+
+<div class="container">
+
+<div class="card">
+
+<h2>📤 Upload Yoga Image</h2>
+
+<form action="/predict"
+method="POST"
+enctype="multipart/form-data">
+
+<input
+type="file"
+name="file"
+required>
+
+<br>
+
+<button type="submit">
+
+🔍 Predict Pose
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<!-- External JS -->
+
+<script
+src="{{ url_for('static', filename='js/input.js') }}">
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,221 @@
+/* Background */
+
+body {
+
+margin: 0;
+
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+background:
+linear-gradient(
+rgba(0,0,0,0.6),
+rgba(0,0,0,0.6)
+),
+url("/static/assets/yoga-bg.jpg");
+
+background-size: cover;
+background-position: center;
+
+color: white;
+
+}
+
+/* Navbar */
+
+.navbar {
+
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+padding: 15px 40px;
+
+background: rgba(0,0,0,0.8);
+
+}
+
+.logo {
+
+font-size: 24px;
+font-weight: bold;
+
+}
+
+.nav-links a {
+
+color: white;
+text-decoration: none;
+margin-left: 20px;
+
+}
+
+/* Layout */
+
+.container {
+
+display: flex;
+justify-content: center;
+align-items: center;
+
+min-height: 85vh;
+
+}
+
+/* Glass Card */
+
+.card {
+
+background: rgba(255,255,255,0.15);
+
+backdrop-filter: blur(12px);
+
+padding: 40px;
+
+border-radius: 20px;
+
+text-align: center;
+
+box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+
+width: 450px;
+
+}
+
+/* Camera */
+
+video {
+
+border-radius: 15px;
+border: 3px solid white;
+
+}
+
+/* Buttons */
+
+button {
+
+margin-top: 20px;
+
+padding: 12px 25px;
+
+font-size: 16px;
+
+border-radius: 10px;
+
+border: none;
+
+cursor: pointer;
+
+transition: 0.3s;
+
+}
+
+.start-btn {
+
+background: #00c9a7;
+color: white;
+
+}
+
+.capture-btn {
+
+background: #ff6f61;
+color: white;
+
+}
+
+button:hover {
+
+transform: scale(1.08);
+
+}
+
+/* Pose */
+
+.pose-text {
+
+font-size: 22px;
+
+margin-top: 20px;
+
+color: #00ffcc;
+
+font-weight: bold;
+
+}
+
+/* Progress */
+
+.progress {
+
+width: 100%;
+background: #ddd;
+border-radius: 20px;
+margin-top: 10px;
+
+}
+
+.progress-bar {
+
+height: 15px;
+background: #00ffcc;
+width: 0%;
+border-radius: 20px;
+
+}
+
+/* Loader */
+
+.loader {
+
+display: none;
+
+margin-top: 15px;
+
+border: 6px solid #f3f3f3;
+
+border-top: 6px solid #00ffcc;
+
+border-radius: 50%;
+
+width: 40px;
+height: 40px;
+
+animation: spin 1s linear infinite;
+
+margin-left: auto;
+margin-right: auto;
+
+}
+
+@keyframes spin {
+
+0% { transform: rotate(0deg); }
+
+100% { transform: rotate(360deg); }
+
+}
+
+#referenceImage {
+
+margin-top: 15px;
+
+border-radius: 12px;
+
+border: 3px solid white;
+
+display: none;
+
+}
+
+#capturedImage {
+
+margin-top: 15px;
+
+border-radius: 12px;
+
+border: 3px solid white;
+
+display: none;
+
+}

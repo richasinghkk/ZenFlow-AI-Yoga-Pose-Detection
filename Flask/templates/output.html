@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Prediction Result - ZenFlow</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- External CSS -->
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/output.css') }}">
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<div class="navbar">
+
+<div class="logo">
+
+🧘 ZenFlow
+
+</div>
+
+<div class="nav-links">
+
+<a href="/">Home</a>
+
+<a href="/input">Upload</a>
+
+<a href="/webcam">Webcam</a>
+
+</div>
+
+</div>
+
+<!-- Result Section -->
+
+<div class="container">
+
+<div class="card">
+
+<h2>🔍 Prediction Result</h2>
+
+<p class="pose">
+
+Predicted Pose: {{ prediction }}
+
+</p>
+
+<!-- Uploaded Image -->
+
+<img src="{{ img_path }}"
+     width="300"
+     class="result-img">
+
+<br>
+
+<a href="/input">
+
+<button>
+
+🔁 Try Another Image
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+<!-- External JavaScript -->
+
+<script
+src="{{ url_for('static', filename='js/output.js') }}">
+</script>
+
+</body>
+
+</html>
