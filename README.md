@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🧘 ZenFlow — AI Yoga Pose Detection
 
 ZenFlow is an AI-powered yoga pose detection system that uses Deep Learning and Computer Vision to identify yoga poses from images and webcam input.
@@ -27,8 +26,114 @@ Framework: **TensorFlow / Keras**
 
 Input Size:
 
-```text
-224 x 224 pixels
-=======
-# ZenFlow_Project
->>>>>>> e1a48ce231148ab162d1ba0e6bd52da4ca80f50d
+224 × 224 pixels
+
+Detected Classes:
+
+- Downdog  
+- Goddess  
+- Plank  
+- Tree  
+- Warrior2  
+
+---
+
+# 🛠 Tech Stack
+
+Frontend:
+
+- HTML  
+- CSS  
+- JavaScript  
+
+Backend:
+
+- Flask  
+
+AI / ML:
+
+- TensorFlow  
+- OpenCV  
+- NumPy  
+
+---
+
+# 📂 Project Structure
+
+ZenFlow_Project/
+
+├── app.py  
+├── templates/  
+│   ├── index.html  
+│   ├── input.html  
+│   ├── output.html  
+│   ├── webcam.html  
+
+├── static/  
+│   ├── css/  
+│   ├── js/  
+│   ├── assets/  
+│   ├── reference_images/  
+
+├── requirements.txt  
+├── README.md  
+├── .gitignore  
+
+---
+
+# 📥 Download Model File
+
+Due to GitHub file size limits, the trained model file is hosted externally.
+
+Download model from:
+
+(Paste your Google Drive model link here)
+
+After downloading:
+
+Place file inside:
+
+Flask/xcep_yoga.h5
+
+---
+
+# ▶ How to Run Project
+
+Step 1 — Install dependencies:
+
+pip install -r requirements.txt
+
+Step 2 — Run Flask app:
+
+python app.py
+
+Step 3 — Open browser:
+
+http://127.0.0.1:5000
+
+---
+
+# 🎯 Use Cases
+
+- Yoga posture correction  
+- Fitness tracking  
+- Beginner yoga assistance  
+- AI-based wellness tools  
+
+---
+
+# 🔮 Future Improvements
+
+- Real-time posture correction  
+- Angle-based pose feedback  
+- Mobile application integration  
+- Multi-pose detection  
+
+---
+
+# 👩‍💻 Author
+
+**Richa Singh**
+
+AI & Software Engineering Enthusiast  
+Project: ZenFlow — AI Yoga Pose Detection
