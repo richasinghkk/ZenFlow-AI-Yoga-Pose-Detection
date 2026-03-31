@@ -87,7 +87,7 @@ Due to GitHub file size limits, the trained model file is hosted externally.
 
 Download model from:
 
-(Paste your Google Drive model link here)
+(https://drive.google.com/file/d/1wXqMrjW86_6Mo4ivCH3TeGpo2bO4IdFk/view?usp=sharing)
 
 After downloading:
 
